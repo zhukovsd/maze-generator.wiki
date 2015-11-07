@@ -1,0 +1,1 @@
+[Online demo](zhukovsd.github.io/maze-generator/) [Author](https://vk.com/zhukovsd)
