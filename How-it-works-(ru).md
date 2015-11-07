@@ -54,6 +54,6 @@
 
 ## Ресурсы
 1. [Алгоритмы построения лабиринтов, основанные на теории графов](https://en.wikipedia.org/wiki/Maze_generation_algorithm#Graph_theory_based_methods) 
-2. [Алгоритм поиска граней в графе](http://mathoverflow.net/questions/185666/find-all-faces-in-a-graph-from-list-of-edges)
+2. [Алгоритм поиска граней в графе](http://math.stackexchange.com/questions/8140/find-all-cycles-faces-in-a-graph)
 3. [Алгоритм построения остовного дерева - поиск в глубину](https://en.wikipedia.org/wiki/Depth-first_search)
 4. Поиск пути в графе: [алгоритм Дейстры](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm https://en.wikipedia.org/wiki/Breadth-first_search) и [поиск в ширину](https://en.wikipedia.org/wiki/Breadth-first_search)
