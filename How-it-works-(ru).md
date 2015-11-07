@@ -32,7 +32,7 @@
 ### 3. Подграф начального графа стен
 Подграфом графа **A** называется граф, содержащий в себе подмножество вершин и рёбер родительского графа. Построим такой подграф для начального графа, где удалены все рёбра, пересечённые рёбрами остовного дерева - графа пути. Полученный граф и будет являться сгенерированным лабиринтом. Дополнительно удалены рёбра, являющиеся входом и выходом из лабиринта.
 
-<p align="center" style="vertical-align: text-top">
+<p align="center">
   <img src="http://zhukovsd.github.io/maze-generator/article%20images/resulting_and_spanning.png">
 &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="http://zhukovsd.github.io/maze-generator/article%20images/resulting.png" align="top">
@@ -46,10 +46,10 @@
 ### Применение алгоритма
 Универсальность даёт возможность строить лабиринты на основе произвольных начальных конфигураций стен. На картинках ниже представлены лабиринты для круглого и треугольного графа стен, а форма других возможных лабиринтов, которые можно построить с помощью этого алгоритма, ограничена только фантазией.
 
-<p align="center" style="vertical-align: text-top">
-  <img src="https://pp.vk.me/c629523/v629523157/1dcea/RyphDYjSzEU.jpg">
+<p align="center">
+  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/octangular.png">
 &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://pp.vk.me/c629523/v629523157/1dcf8/JViVMEB_0yw.jpg" align="top">
+  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/triangular.png" align="bottom">
 </p>
 
 ## Ресурсы
