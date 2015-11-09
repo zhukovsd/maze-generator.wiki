@@ -12,44 +12,44 @@
 Рассмотрим граф, на основе которого будет построен простой квадратный лабиринт размером 5x5. Начальная конфигурация стен представляет из себя квадратную решётку по 6 вершин в высоту и ширину, которая формирует квадрат из граней размером 5x5.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/initial.png">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/initial.png">
 </p>
 
 ### 1. Двойственный граф
 Первым шагом алгоритма является выявление всех комнат (граней), переходы между которыми будут формировать путь лабиринта. С этой целью для начального графа стен необходимо построить двойственный граф. В теории графов двойственным графом называется такой граф, каждая вершина которого соответствует грани внешнего графа, а рёбра соединяют вершины, соответствующие граням, имеющие одно или более общих рёбер. Построим двойственный граф для имеющегося начального графа.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/dual.png">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/dual.png">
 </p>
 
 ### 2. Остовное дерево
 В полученном двойственном графе заключены всевозможные переходы между гранями начального графа стен. Чтобы быть сложным, путь внутри лабиринта должен ветвиться, включать в себя много тупиков и не содержать петель. В теории графов существует понятие остовного дерева. Остовное дерево графа **A** содержит в себе все его вершины, и такое подмножество рёбер, что между любыми двумя его вершинами можно пройти единственным способом, двигаясь по рёбрам. Можно сделать вывод, что путём лабиринта должно являться остовное дерево для двойственного графа полученного на шаге 1. Построение остовного дерева с большим количеством тупиков и ветвлений усложнит поиск пути в лабиринте. Такое дерево для графа, полученного на шаге 1, представлено на картинке ниже.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/spanning_tree.png">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/spanning_tree.png">
 </p>
 
 ### 3. Подграф начального графа стен
 Подграфом графа **A** называется граф, содержащий в себе подмножество вершин и рёбер родительского графа. Построим такой подграф для начального графа, где удалены все рёбра, пересечённые рёбрами остовного дерева - графа пути. Полученный граф и будет являться сгенерированным лабиринтом. Дополнительно удалены рёбра, являющиеся входом и выходом из лабиринта.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/resulting_and_spanning.png">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting_and_spanning.png">
 &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/resulting.png" align="top">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting.png" align="top">
 </p>
 В заключение можно построить решение лабиринта, подграф графа пути, соединяющий вход и выход.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/resulting_and_path.png">
+  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting_and_path.png">
 </p>
 
 ### Применение алгоритма
 Универсальность даёт возможность строить лабиринты на основе произвольных начальных конфигураций стен. На картинках ниже представлены лабиринты для круглого и треугольного графа стен, а форма других возможных лабиринтов, которые можно построить с помощью этого алгоритма, ограничена только фантазией.
 
 <p align="center">
-  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/octangular.png">
+  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/ru/octangular.png">
 &nbsp;&nbsp;&nbsp;&nbsp;
-  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/triangular.png" align="bottom">
+  <img width="45%" src="http://zhukovsd.github.io/maze-generator/article%20images/ru/triangular.png" align="bottom">
 </p>
 
 ## Ресурсы
