@@ -34,7 +34,7 @@
 
 <p align="center">
   <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting_and_spanning.png">
-&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;
   <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting.png" align="top">
 </p>
 В заключение можно построить решение лабиринта, подграф графа пути, соединяющий вход и выход.
