@@ -33,9 +33,9 @@
 Подграфом графа **A** называется граф, содержащий в себе подмножество вершин и рёбер родительского графа. Построим такой подграф для начального графа, где удалены все рёбра, пересечённые рёбрами остовного дерева - графа пути. Полученный граф и будет являться сгенерированным лабиринтом. Дополнительно удалены рёбра, являющиеся входом и выходом из лабиринта.
 
 <p align="center">
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting_and_spanning.png">
-&nbsp;
-  <img src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting.png" align="top">
+  <img width="35%" src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting_and_spanning.png">
+&nbsp;&nbsp;&nbsp;
+  <img width="35%" src="http://zhukovsd.github.io/maze-generator/article%20images/ru/resulting.png" align="top">
 </p>
 В заключение можно построить решение лабиринта, подграф графа пути, соединяющий вход и выход.
 
